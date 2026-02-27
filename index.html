@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Give u the moon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-wrapper">
+
+    <!-- Header -->
+    <header class="player-header">
+      <button class="btn-icon" id="btn-down" aria-label="Minimizar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+      <div class="header-center">
+        <span class="header-label">TOCANDO AGORA</span>
+        <span class="header-title" id="song-title">Give u the moon</span>
+      </div>
+      <button class="btn-icon" aria-label="Mais opções">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <circle cx="12" cy="5" r="1.5"/>
+          <circle cx="12" cy="12" r="1.5"/>
+          <circle cx="12" cy="19" r="1.5"/>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Conteúdo rolável -->
+    <main class="player-content">
+
+      <!-- Carrossel de imagens -->
+      <section class="carousel-section">
+        <div class="carousel-track" id="carousel-track">
+          <div class="carousel-slide placeholder-slide">
+            <div class="placeholder-heart">♥</div>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </section>
+
+      <!-- Info da música -->
+      <section class="song-info">
+        <div class="song-meta">
+          <div class="song-name" id="display-song-title">Give u the moon</div>
+          <div class="song-artist" id="display-song-artist">Lil Peep</div>
+        </div>
+        <button class="btn-like" id="btn-like" aria-label="Curtir">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </button>
+      </section>
+
+      <!-- Barra de progresso -->
+      <section class="progress-section">
+        <div class="progress-bar-container" id="progress-container">
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progress-fill"></div>
+            <div class="progress-thumb" id="progress-thumb"></div>
+          </div>
+        </div>
+        <div class="progress-times">
+          <span id="time-current">0:00</span>
+          <span id="time-remaining">-0:00</span>
+        </div>
+      </section>
+
+      <!-- Controles do player -->
+      <section class="controls-section">
+        <button class="btn-control btn-secondary" id="btn-shuffle" aria-label="Embaralhar">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 3l4 4-4 4M20 7H9.5C6.5 7 4 9.5 4 12.5M8 21l-4-4 4-4M4 17h10.5c3 0 5.5-2.5 5.5-5.5"/>
+          </svg>
+        </button>
+        <button class="btn-control btn-secondary" id="btn-prev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="19 20 9 12 19 4 19 20"/>
+            <line x1="5" y1="19" x2="5" y2="5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button class="btn-play" id="btn-play" aria-label="Play/Pause">
+          <svg id="icon-play" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          <svg id="icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none">
+            <rect x="6" y="4" width="4" height="16" rx="1"/>
+            <rect x="14" y="4" width="4" height="16" rx="1"/>
+          </svg>
+        </button>
+        <button class="btn-control btn-secondary" id="btn-next" aria-label="Próxima">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="5 4 15 12 5 20 5 4"/>
+            <line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button class="btn-control btn-secondary" id="btn-repeat" aria-label="Repetir">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="17 1 21 5 17 9"/>
+            <path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+            <polyline points="7 23 3 19 7 15"/>
+            <path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+          </svg>
+        </button>
+      </section>
+
+      <!-- Separador com indicador de scroll -->
+      <div class="scroll-hint">
+        <span>Sobre o casal</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+
+      <!-- Seção Sobre o Casal -->
+      <section class="about-section" id="sobre-o-casal">
+        <div class="about-header">
+          <div class="about-icon">♥</div>
+          <h2 class="about-title">Sobre o casal</h2>
+        </div>
+
+        <div class="about-since">
+          <span class="since-label">Juntos desde</span>
+          <span class="since-date">Julho de 2023</span>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number" id="months-together">--</span>
+            <span class="stat-label">meses juntos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" id="days-together">--</span>
+            <span class="stat-label">dias de amor</span>
+          </div>
+        </div>
+
+        <div class="about-description">
+          <p>
+            Desde o primeiro dia, cada momento ao seu lado se tornou especial.
+            Obrigado por cada sorriso, cada abraço, cada beijo, cada conversa e cada memória que construímos juntos.
+            Você é a música que o meu coração escolheu tocar todos os dias.<br> Eu te amo Larissa ♥
+          </p>
+        </div>
+
+        <div class="about-song-credit">
+          <div class="song-credit-label">Esta playlist foi feita especialmente para você</div>
+          <div class="song-credit-heart">♥</div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Elemento de áudio -->
+    <audio id="audio-player" preload="metadata">
+      <source src="assets/audio/give-u-the-moon.mp3" type="audio/mpeg" />
+    </audio>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
