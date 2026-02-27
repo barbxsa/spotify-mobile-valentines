@@ -54,8 +54,8 @@ Você pode adicionar ou remover quantas fotos quiser. Formatos suportados: `.jpg
 No `script.js`, edite:
 
 ```js
-songTitle: 'Sweet',
-songArtist: 'Cigarettes After Sex',
+songTitle: 'Nome da música',
+songArtist: 'Nome do artista',
 ```
 
 ---
